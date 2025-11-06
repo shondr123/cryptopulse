@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CryptoPulse • Reports</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/chartjs-chart-financial@3"></script>
+  <script src="https://cdn.jsdelivr.net/npm/chartjs-plugin-datalabels@2"></script>
+
+</head>
+<body>
+  <div class="parallax-bg"></div>
+
+  <header>
+    <nav class="navbar">
+      <div class="logo">CryptoPulse
+         <span class="pulse-icon"></span>
+      </div>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="reports.html" class="active">Reports</a></li>
+        <li><a href="about.html">About</a></li>
+      </ul>
+    </nav>
+    <section class="hero-parallax small">
+      <div class="hero-content">
+        <h1>Live Reports</h1>
+        <p>Realtime tracking for your selected coins</p>
+      </div>
+    </section>
+  </header>
+
+  <main>
+    <div class="chart-card">
+      <div class="chart-header">
+        <h2>Realtime Prices</h2>
+        <div class="currency-switch">
+            <button data-ccy="USD" class="active" data-tooltip="Show values in US dollars">USD</button>
+            <button data-ccy="EUR" data-tooltip="Show values in euros">EUR</button>
+            <button data-ccy="ILS" data-tooltip="Show values in Israeli shekels">ILS</button>
+        </div>
+      </div>
+      <div class="chart-body">
+        <canvas id="reportChart"></canvas>
+        <div id="chartLoader" class="mini-loader">
+          <div class="spinner"></div>
+          <p>Loading data...</p>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>

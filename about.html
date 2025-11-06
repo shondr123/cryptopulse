@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CryptoPulse • About</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="parallax-bg"></div>
+
+  <header>
+    <nav class="navbar">
+      <div class="logo">CryptoPulse
+         <span class="pulse-icon"></span>
+      </div>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="reports.html">Reports</a></li>
+        <li><a href="about.html" class="active">About</a></li>
+      </ul>
+    </nav>
+    <section class="hero-parallax small">
+      <div class="hero-content">
+        <h1>About CryptoPulse</h1>
+      </div>
+    </section>
+  </header>
+
+  <main class="about">
+    <div class="about-card">
+      <h2>Project Description</h2>
+      <p>
+          CryptoPulse is a web project that allows users to 
+          <strong>track cryptocurrencies in real time</strong>. 
+      </p>
+      <p>
+          The site includes three main pages: a 
+          <em>Home page</em> with a searchable list of coins, 
+          a <em>Reports page</em> that shows live charts for selected coins, 
+          and an <em>About page</em> with project details. 
+      </p>
+      <p>
+          Key features include quick search, "More Info" pop-ups with prices in multiple currencies, 
+          and the ability to select up to five favorite coins for tracking. 
+          The design is clean, responsive, and enhanced with animated loaders for a modern user experience.
+      </p>
+      <p>
+          Data is powered by live APIs from <strong>CoinGecko</strong> and <strong>CryptoCompare</strong>, 
+          with interactive charts displayed using <strong>Chart.js</strong>.
+      </p>
+
+      <h2>Developer Info</h2>
+      <img src="images/myPhoto.jpg" alt="Your photo" class="profile-img">
+      <p>Name: Shon Drapkin</p>
+      <p>Age: 24</p>
+      <p>Address: Gadot 28 street, Hadera</p>
+
+      <h2>APIs</h2>
+      <ul>
+        <li><a href="https://api.coingecko.com/api/v3/coins/markets?vs_currency=usd" target="_blank" data-tooltip="Front page coins list">Coin List</a></li>
+        <li><a href="https://api.coingecko.com/api/v3/coins/bitcoin" target="_blank" data-tooltip="Info on a single coin, ex. BitCoin">Coin Info</a></li>
+        <li><a href="https://min-api.cryptocompare.com/data/pricemulti?tsyms=usd&fsyms=btc,eth,doge" target="_blank" data-tooltip="Info on coins value, ex. btc, eth, doge">Live Prices</a></li>
+      </ul>
+    </div>
+  </main>
+</body>
+</html>

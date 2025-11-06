@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CryptoPulse • Home</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+  <div class="parallax-bg"></div>
+
+  <div id="loader" class="loader-overlay">
+    <div class="spinner"></div>
+  </div>
+
+  <header>
+    <nav class="navbar">
+      <div class="logo">CryptoPulse
+         <span class="pulse-icon"></span>
+      </div>
+
+      <ul class="nav-links">
+        <li><a href="index.html" class="active">Home</a></li>
+        <li><a href="reports.html">Reports</a></li>
+        <li><a href="about.html">About</a></li>
+      </ul>
+      <input type="text" id="searchInput" placeholder="Search coins...">
+    </nav>
+    <section class="hero-parallax">
+      <div class="hero-content">
+        <h1>CryptoPulse</h1>
+        <p>Track your favorite cryptocurrencies</p>
+      </div>
+    </section>
+  </header>
+  <main>
+    <section id="coinsContainer" class="cards"></section>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
